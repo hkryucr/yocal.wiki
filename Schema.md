@@ -47,8 +47,8 @@
 | address1             | string    | not null                  |
 | address2             | string    |                           |
 | address3             | string    |                           |
-| is_claimed           | string    | not null                  |
-| is_closed            | string    | not null                  |
+| is_claimed           | boolean   | not null                  |
+| is_closed            | boolean   | not null                  |
 | hoursday_id          | integer   | not null                  |
 | review_id            | integer   | not null                  |
 | category_id          | integer   | not null                  |
