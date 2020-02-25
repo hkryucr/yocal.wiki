@@ -19,12 +19,21 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
+## Saved_businesses
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null              |
+| business_id | integer   | not null              |
 
+* index on user_id
+* index on business_id
+ 
 ## Businesses
 | column name          | data type | details                   |
 |----------------------|-----------|---------------------------|
 | id                   | integer   | not null, primary key     |
-| business_name        | string    | not null, indexed, unique |
+| business_name        | string    | not null, indexed         |
 | url                  | string    |                           |
 | coordinate_latitude  | string    | not null                  |
 | coordinate_longitude | string    | not null                  |
@@ -46,8 +55,8 @@
 | category_id          | integer   | not null                  |
 |                      |           |                           |
 |                      |           |                           |
-* index on business_name, unique: true
 
+* index on business_name
 
 ## hours
 | column name  | data type | details               |
@@ -71,8 +80,8 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-* index on business_id, unique: true
-* index on hours_id, unique: true
+* index on business_id 
+* index on hours_id 
 
 ## categories
 | column name     | data type | details               |
@@ -88,6 +97,6 @@
 | user_id     | integer   | not null, indexed     |
 | friend_id   | integer   | not null, indexed     |
 
-* index on user_id, unique: true
-* index on friend_id, unique: true
+* index on user_id 
+* index on friend_id 
 
