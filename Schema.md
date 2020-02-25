@@ -49,7 +49,6 @@
 | address3             | string    |                           |
 | is_claimed           | boolean   | not null                  |
 | is_closed            | boolean   | not null                  |
-| hoursday_id          | integer   | not null                  |
 | review_id            | integer   | not null                  |
 | category_id          | integer   | not null                  |
 | created_at           | datetime  | not null                  |
@@ -68,21 +67,11 @@
 | end          | string    | not null              |
 | day          | integer   | not null              |
 | hours_type   | string    | not null              |
+| business_id  | integer   | not null, indexed     |
 | created_at   | datetime  | not null              |
 | updated_at   | datetime  | not null              |
 
-
-## Business_hours
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| business_id | integer   | not null, indexed     |
-| hours_id    | integer   | not null, indexed     |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
-
 * index on business_id 
-* index on hours_id 
 
 ## Categories
 | column name     | data type | details               |
