@@ -49,7 +49,6 @@
 | address3             | string    |                           |
 | is_claimed           | boolean   | not null                  |
 | is_closed            | boolean   | not null                  |
-| review_id            | integer   | not null                  |
 | category_id          | integer   | not null                  |
 | created_at           | datetime  | not null                  |
 | updated_at           | datetime  | not null                  |
