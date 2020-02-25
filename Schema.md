@@ -18,3 +18,24 @@
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
+
+
+
+
+## hours
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| id           | integer   | not null, primary key |
+| is_overnight | string    | not null              |
+| start        | string    | not null              |
+| end          | string    | not null              |
+| day          | integer   | not null              |
+| hours_type   | string    |                       |
+
+## business_hours
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| business_id | integer   | not null, indexed     |
+| hours_id    | integer   | not null, indexed     |
+
