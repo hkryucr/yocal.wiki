@@ -85,7 +85,7 @@
 * index on business_id 
 * index on hours_id 
 
-## categories
+## Categories
 | column name     | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
@@ -94,7 +94,7 @@
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
-## friends
+## Friends
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
