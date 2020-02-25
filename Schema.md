@@ -106,3 +106,17 @@
 * index on user_id 
 * index on friend_id 
 
+## Reviews
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null, indexed     |
+| business_id | integer   | not null, indexed     |
+| rating      | string    | not null              |
+| photo       | string    |                       |
+| text        | string    | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+* index on user_id 
+* index on business_id
