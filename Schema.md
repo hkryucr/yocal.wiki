@@ -31,7 +31,7 @@
 | start        | string    | not null              |
 | end          | string    | not null              |
 | day          | integer   | not null              |
-| hours_type   | string    |                       |
+| hours_type   | string    | not null              |
 | created_at   | datetime  | not null              |
 | updated_at   | datetime  | not null              |
 
@@ -45,4 +45,23 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
+* index on business_id, unique: true
+* index on hours_id, unique: true
+
+## categories
+| column name     | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| title           | string    | not null              |
+| parent_category | string    | not null              |
+
+## friends
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null, indexed     |
+| friend_id   | integer   | not null, indexed     |
+
+* index on user_id, unique: true
+* index on friend_id, unique: true
 
