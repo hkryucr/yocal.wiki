@@ -8,7 +8,6 @@
 | password_digest   | string    | not null                  |
 | zipcode           | string    | not null                  |
 | birthday          | datetime  |                           |
-| friend_id         | integer   |                           |
 | saved_business_id | integer   |                           |
 | review_id         | integer   |                           |
 | session_token     | string    | not null, indexed, unique |
