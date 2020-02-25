@@ -20,6 +20,7 @@
 * index on session_token, unique: true
 
 
+## Businesses
 
 
 ## hours
@@ -31,6 +32,9 @@
 | end          | string    | not null              |
 | day          | integer   | not null              |
 | hours_type   | string    |                       |
+| created_at   | datetime  | not null              |
+| updated_at   | datetime  | not null              |
+
 
 ## business_hours
 | column name | data type | details               |
@@ -38,4 +42,7 @@
 | id          | integer   | not null, primary key |
 | business_id | integer   | not null, indexed     |
 | hours_id    | integer   | not null, indexed     |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
 
