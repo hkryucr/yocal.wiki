@@ -25,6 +25,8 @@
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null              |
 | business_id | integer   | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 * index on user_id
 * index on business_id
@@ -53,12 +55,12 @@
 | hoursday_id          | integer   | not null                  |
 | review_id            | integer   | not null                  |
 | category_id          | integer   | not null                  |
-|                      |           |                           |
-|                      |           |                           |
+| created_at           | datetime  | not null                  |
+| updated_at           | datetime  | not null                  |
 
 * index on business_name
 
-## hours
+## Hours
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | id           | integer   | not null, primary key |
@@ -71,7 +73,7 @@
 | updated_at   | datetime  | not null              |
 
 
-## business_hours
+## Business_hours
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -89,6 +91,8 @@
 | id              | integer   | not null, primary key |
 | title           | string    | not null              |
 | parent_category | string    | not null              |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
 
 ## friends
 | column name | data type | details               |
@@ -96,6 +100,8 @@
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, indexed     |
 | friend_id   | integer   | not null, indexed     |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 * index on user_id 
 * index on friend_id 
