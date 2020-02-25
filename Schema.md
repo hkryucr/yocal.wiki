@@ -37,8 +37,8 @@
 | id                   | integer   | not null, primary key     |
 | business_name        | string    | not null, indexed         |
 | url                  | string    |                           |
-| coordinate_latitude  | string    | not null                  |
-| coordinate_longitude | string    | not null                  |
+| coordinate_latitude  | string    | not null, indexed         |
+| coordinate_longitude | string    | not null, indexed         |
 | phone                | string    | not null                  |
 | price                | string    | not null                  |
 | rating               | string    | not null                  |
@@ -59,6 +59,8 @@
 | updated_at           | datetime  | not null                  |
 
 * index on business_name
+* index on coordinate_latitude
+* index on coordinate_longitude
 
 ## Hours
 | column name  | data type | details               |
