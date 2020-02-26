@@ -50,6 +50,7 @@
 | is_claimed           | boolean   | not null                  |
 | is_closed            | boolean   | not null                  |
 | category_id          | integer   | not null                  |
+| owner_id             | integer   | not null                  |
 | created_at           | datetime  | not null                  |
 | updated_at           | datetime  | not null                  |
 
