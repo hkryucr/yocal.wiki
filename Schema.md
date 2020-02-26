@@ -112,7 +112,7 @@
 | user_id     | integer   | not null, indexed     |
 | business_id | integer   | not null, indexed     |
 | rating      | string    | not null              |
-| photo       | string    |                       |
+| photo_url   | string    |                       |
 | text        | string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
