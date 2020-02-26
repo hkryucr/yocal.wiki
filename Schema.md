@@ -63,7 +63,7 @@
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | id           | integer   | not null, primary key |
-| is_overnight | string    | not null              |
+| is_overnight | boolean   | not null              |
 | start        | string    | not null              |
 | end          | string    | not null              |
 | day          | integer   | not null              |
