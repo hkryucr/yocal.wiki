@@ -7,7 +7,7 @@
 | email             | string    | not null, indexed, unique |
 | password_digest   | string    | not null                  |
 | zipcode           | string    | not null                  |
-| birthday          | datetime  |                           |
+| birthday          | string    |                           |
 | session_token     | string    | not null, indexed, unique |
 | created_at        | datetime  | not null                  |
 | updated_at        | datetime  | not null                  |
