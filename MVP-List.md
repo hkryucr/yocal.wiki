@@ -8,7 +8,7 @@ MVP List
 * Google Maps API implementation allows users to locate restaurants on maps
 
 ## 3. Social login
-* User can create an account and sign-in with secure authentication
+* Users can create an account and sign-in with secure authentication
 * Users can be friends with each other
 
 ## 4. Photo uploaing
