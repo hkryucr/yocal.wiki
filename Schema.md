@@ -50,7 +50,6 @@
 | address3             | string    |                           |
 | is_claimed           | boolean   | not null                  |
 | is_closed            | boolean   | not null                  |
-| category_id          | integer   | not null                  |
 | owner_id             | integer   | not null                  |
 | created_at           | datetime  | not null                  |
 | updated_at           | datetime  | not null                  |
@@ -78,10 +77,21 @@
 | column name     | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
-| title           | string    | not null              |
-| parent_category | string    | not null              |
+| name            | string    | not null              |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
+
+## Categorizing
+| column name     | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| business_id     | integer   | not null, indexed     |
+| category_id     | integer   | not null, indexed     |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
+
+* index on business_id 
+* index on category_id 
 
 ## Friends
 | column name | data type | details               |
