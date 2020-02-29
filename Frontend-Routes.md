@@ -17,12 +17,18 @@ The following routes, defined in `App`, will render components between NavBar an
   * `SessionForm`
 * `/users/:userId`
   * `ProfileComponent`
+  * ReviewIndex
+  * SavedBusinessIndex
+  * FriendIndex
 * `/users/new`
   * UserForm
 * `/users/:userId/edit`
   * UserForm
 * `/businesses/:businessId`
   * BusinessShow
+  * HourIndex
+  * ReviewIndex
+  * CategoryIndex
 * `/businesses/:businessId/edit`
   * BusinessForm
 
