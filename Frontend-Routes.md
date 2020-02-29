@@ -33,3 +33,5 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `BusinessIndex`
 * `/businessPhotos`
   * `BusinessIndex`
+* `/writeReview`
+  * `ReviewForm`
