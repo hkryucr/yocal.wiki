@@ -29,5 +29,6 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `HourIndex`
   * `ReviewIndex`
   * `CategoryIndex`
-
+* `/search`
+  * 'BusinessIndex'
 
