@@ -1,3 +1,5 @@
+Yocal, a Yelp clone, is a social media application that allows users to search for restaurants, obtain the information of the restaurants, and write and rates the restaurants that can be shared by other people.
+
 MVP List
 ## 1. Hosting on Heroku
 
