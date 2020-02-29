@@ -7,16 +7,14 @@
                 username: "henryryu",
                 email: "henryryu@gmail.com",
                 zipcode: "94538",
-                birthday: "2020-02-26",
-                imageUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+                birthday: "2020-02-26"
             },
             2: {
                 id: 2,
                 username: "billyjan",
                 email: "billyjan@gmail.com",
                 zipcode: "94121",
-                birthday: "2010-08-21",
-                imageUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+                birthday: "2010-08-21"
             }
         },
         businesses: {
@@ -29,7 +27,6 @@
                 phone: "+14157492060",
                 price: "$$$$",
                 rating: "4.5",
-                imgUrl: "https://s3-media2.fl.yelpcdn.com/bphoto/CPc91bGzKBe95aM5edjhhQ/o.jpg",
                 zipcode: "93870",
                 country: "US",
                 state: "CA",
@@ -50,7 +47,6 @@
                 phone: "+14157497890",
                 price: "$$",
                 rating: "4.0",
-                imgUrl: "https://s3-media2.fl.yelpcdn.com/bphoto/CPc91bGzKFe87aM5edjhhQ/o.jpg",
                 zipcode: "94270",
                 country: "US",
                 state: "CA",
@@ -153,7 +149,6 @@
                 userId: 2,
                 businessId: 3,
                 rating: 4,
-                photoUrl: "www.google.com/pic.jpeg",
                 text: "This is a great restaurant"
             },
             2: {
@@ -161,7 +156,6 @@
                 userId: 2,
                 businessId: 3,
                 rating: 5,
-                photoUrl: "https://www.yelp.com/user_details?userid=W8UK02IDdRS2GL_66fuq6w",
                 text: "Went back again to this place since the last time i visited the bay area 5 months ago, and nothing has changed. Still the sketchy Mission, Still the cashier..."
             }
         }
