@@ -8,9 +8,9 @@
                 email: "henryryu@gmail.com",
                 zipcode: "94538",
                 birthday: "2020-02-26",
-                reviews: [],
-                savedBusinesses: [3, 4],
-                friends: []
+                authoredReviewIds: [],
+                userSavedBusinessIds: [3, 4],
+                userFriendIds: []
             },
             2: {
                 id: 2,
@@ -18,9 +18,9 @@
                 email: "billyjan@gmail.com",
                 zipcode: "94121",
                 birthday: "2010-08-21",
-                reviews: [1, 2],
-                savedBusinesses: [],
-                friends: [3]
+                authoredReviewIds: [1, 2],
+                userSavedBusinessIds: [],
+                userFriendIds: [3]
             }
         },
         businesses: {
@@ -42,10 +42,9 @@
                 address3: "",
                 isClaimed: true,
                 isClosed: false,
-                ownerId: 1,
-                hours: [],
-                categories: [5],
-                reviews: [2]
+                businessHourIds: [],
+                businessCategoryIds: [5],
+                businessReviewIds: [2]
             },
             2: {
                 id: 2,
@@ -65,10 +64,9 @@
                 address3: "",
                 isClaimed: true,
                 isClosed: false,
-                ownerId: 4,
-                hours: [1, 2, 3],
-                categories: [3],
-                reviews: [1]
+                businessHourIds: [1, 2, 3],
+                businessCategoryIds: [3],
+                businessReviewIds: [1]
             }
         },
         savedBusinesses: {
