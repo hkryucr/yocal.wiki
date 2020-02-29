@@ -7,14 +7,20 @@
                 username: "henryryu",
                 email: "henryryu@gmail.com",
                 zipcode: "94538",
-                birthday: "2020-02-26"
+                birthday: "2020-02-26",
+                reviews: [],
+                savedBusinesses: [3, 4],
+                friends: []
             },
             2: {
                 id: 2,
                 username: "billyjan",
                 email: "billyjan@gmail.com",
                 zipcode: "94121",
-                birthday: "2010-08-21"
+                birthday: "2010-08-21",
+                reviews: [1, 2],
+                savedBusinesses: [],
+                friends: [3]
             }
         },
         businesses: {
@@ -36,7 +42,10 @@
                 address3: "",
                 isClaimed: true,
                 isClosed: false,
-                ownerId: 1
+                ownerId: 1,
+                hours: [],
+                categories: [5],
+                reviews: [2]
             },
             2: {
                 id: 2,
@@ -56,7 +65,10 @@
                 address3: "",
                 isClaimed: true,
                 isClosed: false,
-                ownerId: 4
+                ownerId: 4,
+                hours: [1, 2, 3],
+                categories: [3],
+                reviews: [1]
             }
         },
         savedBusinesses: {
@@ -84,7 +96,7 @@
                 end: "1900",
                 day: 0,
                 hoursType: "regular",
-                businessId: 3
+                businessId: 2
             },
             2: {
                 id: 2,
@@ -93,7 +105,7 @@
                 end: "1900",
                 day: 1,
                 hoursType: "regular",
-                businessId: 3
+                businessId: 2
             },
             3: {
                 id: 3,
@@ -102,7 +114,7 @@
                 end: "1500",
                 day: 2,
                 hoursType: "regular",
-                businessId: 3
+                businessId: 2
             }
         },
         categories: {
@@ -127,7 +139,7 @@
             },
             2: {
                 id: 2,
-                businessId: 4,
+                businessId: 1,
                 categoryId: 5
             }
         },
@@ -147,14 +159,14 @@
             1: {
                 id: 1,
                 userId: 2,
-                businessId: 3,
+                businessId: 2,
                 rating: 4,
                 text: "This is a great restaurant"
             },
             2: {
                 id: 2,
                 userId: 2,
-                businessId: 3,
+                businessId: 1,
                 rating: 5,
                 text: "Went back again to this place since the last time i visited the bay area 5 months ago, and nothing has changed. Still the sketchy Mission, Still the cashier..."
             }
