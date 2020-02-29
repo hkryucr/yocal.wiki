@@ -25,8 +25,7 @@
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
-* index on `user_id`
-* index on `business_id`
+* index on `[:user_id, :business_id], unique: true`
 * `user_id` references `users`
 * `business_id` references `businesses`
  
@@ -93,8 +92,7 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-* index on `business_id` 
-* index on `category_id` 
+* index on `[:category_id, :business_id], unique: true`
 * `business_id` references `businesses`
 * `category_id` references `categories`
 
@@ -107,8 +105,7 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-* index on `user_id` 
-* index on `friend_id`
+* index on `[:user_id, :friend_id], unique: true`
 * `user_id` references `users`
 * `friend_id` references 'users'
 
@@ -124,7 +121,6 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-* index on `user_id` 
-* index on `business_id`
+* index on `[:user_id, :business_id], unique: true`
 * `user_id` references `users`
 * `business_id` references `businesses`
