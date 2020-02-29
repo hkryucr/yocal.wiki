@@ -17,7 +17,6 @@ The following routes, defined in `App`, will render components between NavBar an
   * `SessionForm`
 * `/users/:userId`
   * `ProfileComponent`
-  * `ProfileComponent`
 * `/users/new`
   * UserForm
 * `/users/:userId/edit`
