@@ -1,34 +1,36 @@
 # Database Schema
-## users
+## `users`
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
-| id                | integer   | not null, primary key     |
-| username          | string    | not null, indexed, unique |
-| email             | string    | not null, indexed, unique |
-| password_digest   | string    | not null                  |
-| zipcode           | string    | not null                  |
-| birthday          | string    |                           |
-| session_token     | string    | not null, indexed, unique |
-| created_at        | datetime  | not null                  |
-| updated_at        | datetime  | not null                  |
+| `id`              | integer   | not null, primary key     |
+| `username`        | string    | not null, indexed, unique |
+| `email`           | string    | not null, indexed, unique |
+| `password_digest` | string    | not null                  |
+| `zipcode`         | string    | not null                  |
+| `birthday`        | string    |                           |
+| `session_token`   | string    | not null, indexed, unique |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 
-* index on username, unique: true
-* index on email, unique: true
-* index on session_token, unique: true
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 
-## saved_businesses
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| user_id     | integer   | not null, indexed     |
-| business_id | integer   | not null, indexed     |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+## `saved_businesses`
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | not null, primary key |
+| `user_id`    | integer   | not null, indexed     |
+| `business_id`| integer   | not null, indexed     |
+| `created_at` | datetime  | not null              |
+| `updated_at` | datetime  | not null              |
 
-* index on user_id
-* index on business_id
+* index on `user_id`
+* index on `business_id`
+* `user_id` references `users`
+* `business_id` references `businesses`
  
-## Businesses
+## `businesses`
 | column name          | data type | details                   |
 |----------------------|-----------|---------------------------|
 | id                   | integer   | not null, primary key     |
