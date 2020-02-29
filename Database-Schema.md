@@ -49,14 +49,12 @@
 | `address3`             | string    |                           |
 | `is_claimed`           | boolean   | not null                  |
 | `is_closed`            | boolean   | not null                  |
-| `owner_id`             | integer   | not null, foreign key     |
 | `created_at`           | datetime  | not null                  |
 | `updated_at`           | datetime  | not null                  |
 
 * index on `business_name`
 * index on `coordinate_latitude`
 * index on `coordinate_longitude`
-* `owner_id` references `users`
 
 ## `hours`
 | column name    | data type | details                         |
@@ -112,7 +110,7 @@
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
-| `user_id`     | integer   | not null, indexed, foreign key |
+| `author_id`   | integer   | not null, indexed, foreign key |
 | `business_id` | integer   | not null, indexed, foreign key |
 | `rating`      | string    | not null                       |
 | `text`        | string    | not null                       |
@@ -120,5 +118,5 @@
 | `updated_at`  | datetime  | not null                       |
 
 * index on `[:user_id, :business_id], unique: true`
-* `user_id` references `users`
+* `author_id` references `users`
 * `business_id` references `businesses`
