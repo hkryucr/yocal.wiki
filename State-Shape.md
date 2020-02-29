@@ -84,7 +84,7 @@
                 end: "1900",
                 day: 0,
                 hoursType: "regular",
-                business_id: 3
+                businessId: 3
             },
             2: {
                 id: 2,
@@ -93,7 +93,7 @@
                 end: "1900",
                 day: 1,
                 hoursType: "regular",
-                business_id: 3
+                businessId: 3
             },
             3: {
                 id: 3,
@@ -102,7 +102,7 @@
                 end: "1500",
                 day: 2,
                 hoursType: "regular",
-                business_id: 3
+                businessId: 3
             }
         },
         categories: {
