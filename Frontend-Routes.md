@@ -31,5 +31,5 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `CategoryIndex`
 * `/search`
   * `BusinessIndex`
-* '/business_photos`
+* `/businessPhotos`
   * `BusinessIndex`
