@@ -39,7 +39,7 @@
 * `GET /api/businesses/:business_id/reviews` - return all reviews for a business
 * `POST /api/users/:user_id/reviews` - write a review on a business
 * `DELETE /api/users/:user_id/reviews` - delete a review on a business
-* 'PATCH /api/users/:user_id/reviews` - edit a review on a business
+* `PATCH /api/users/:user_id/reviews` - edit a review on a business
 
 
 
