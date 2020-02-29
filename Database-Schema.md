@@ -40,7 +40,6 @@
 | `phone`                | string    | not null                  |
 | `price`                | string    | not null                  |
 | `rating`               | string    | not null                  |
-| `img_url`              | string    | not null                  |
 | `zipcode`              | string    | not null                  |
 | `country`              | string    | not null                  |
 | `state`                | string    | not null                  |
@@ -116,7 +115,6 @@
 | `user_id`     | integer   | not null, indexed, foreign key |
 | `business_id` | integer   | not null, indexed, foreign key |
 | `rating`      | string    | not null                       |
-| `photo_url`   | string    |                                |
 | `text`        | string    | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
