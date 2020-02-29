@@ -17,13 +17,13 @@
 * index on `session_token, unique: true`
 
 ## `saved_businesses`
-| column name  | data type | details               |
-|--------------|-----------|-----------------------|
-| `id`         | integer   | not null, primary key |
-| `user_id`    | integer   | not null, indexed     |
-| `business_id`| integer   | not null, indexed     |
-| `created_at` | datetime  | not null              |
-| `updated_at` | datetime  | not null              |
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `user_id`    | integer   | not null, indexed, foreign key |
+| `business_id`| integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
 
 * index on `user_id`
 * index on `business_id`
@@ -51,7 +51,7 @@
 | `address3`             | string    |                           |
 | `is_claimed`           | boolean   | not null                  |
 | `is_closed`            | boolean   | not null                  |
-| `owner_id`             | integer   | not null                  |
+| `owner_id`             | integer   | not null, foreign key     |
 | `created_at`           | datetime  | not null                  |
 | `updated_at`           | datetime  | not null                  |
 
@@ -61,17 +61,17 @@
 * `owner_id` references `users`
 
 ## `hours`
-| column name    | data type | details               |
-|----------------|-----------|-----------------------|
-| `id`           | integer   | not null, primary key |
-| `is_overnight` | boolean   | not null              |
-| `start`        | string    | not null              |
-| `end`          | string    | not null              |
-| `day`          | integer   | not null              |
-| `hours_type`   | string    | not null              |
-| `business_id`  | integer   | not null, indexed     |
-| `created_at`   | datetime  | not null              |
-| `updated_at`   | datetime  | not null              |
+| column name    | data type | details                         |
+|----------------|-----------|---------------------------------|
+| `id`           | integer   | not null, primary key           |
+| `is_overnight` | boolean   | not null                        |
+| `start`        | string    | not null                        |
+| `end`          | string    | not null                        |
+| `day`          | integer   | not null                        |
+| `hours_type`   | string    | not null                        |
+| `business_id`  | integer   | not null, indexed, foreign key  |
+| `created_at`   | datetime  | not null                        |
+| `updated_at`   | datetime  | not null                        |
 
 * index on `business_id`
 * `business_id` references `businesses`
@@ -85,13 +85,13 @@
 | `updated_at`      | datetime  | not null              |
 
 ## `categorizing`
-| column name       | data type | details               |
-|-------------------|-----------|-----------------------|
-| `id`              | integer   | not null, primary key |
-| `business_id`     | integer   | not null, indexed     |
-| `category_id`     | integer   | not null, indexed     |
-| `created_at`      | datetime  | not null              |
-| `updated_at`      | datetime  | not null              |
+| column name       | data type | details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `business_id`     | integer   | not null, indexed, foreign key |
+| `category_id`     | integer   | not null, indexed, foreign key |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
 
 * index on `business_id` 
 * index on `category_id` 
@@ -99,13 +99,13 @@
 * `category_id` references `categories`
 
 ## `friends`
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| `id`          | integer   | not null, primary key |
-| `user_id`     | integer   | not null, indexed     |
-| `friend_id`   | integer   | not null, indexed     |
-| `created_at`  | datetime  | not null              |
-| `updated_at`  | datetime  | not null              |
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------| 
+| `id`          | integer   | not null, primary key          |
+| `user_id`     | integer   | not null, indexed, foreign key |
+| `friend_id`   | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 
 * index on `user_id` 
 * index on `friend_id`
@@ -113,16 +113,16 @@
 * `friend_id` references 'users'
 
 ## `reviews`
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| `id`          | integer   | not null, primary key |
-| `user_id`     | integer   | not null, indexed     |
-| `business_id` | integer   | not null, indexed     |
-| `rating`      | string    | not null              |
-| `photo_url`   | string    |                       |
-| `text`        | string    | not null              |
-| `created_at`  | datetime  | not null              |
-| `updated_at`  | datetime  | not null              |
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `user_id`     | integer   | not null, indexed, foreign key |
+| `business_id` | integer   | not null, indexed, foreign key |
+| `rating`      | string    | not null                       |
+| `photo_url`   | string    |                                |
+| `text`        | string    | not null                       |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 
 * index on `user_id` 
 * index on `business_id`
