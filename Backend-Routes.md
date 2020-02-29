@@ -37,12 +37,12 @@
 
 ### `friends`
 * `GET /api/friends` - returns all friends information (user_id, friend_id)
-* `POST /api/friends/:id` - creates a friend  
-* `DELETE /api/friends/:id` - removes a friend
+* `POST /api/friends/` - creates a friend  
+* `DELETE /api/friends/:user_id` - removes a friend
  
 ### `reviews`
 * `GET /api/reviews` - returns all reviews 
-* `POST /api/reviews/:id` - creates a review
+* `POST /api/reviews/` - creates a review
 * `DELETE /api/reviews/:id` - deletes a review 
 * `PATCH /api/reviews/:id` - edits a review 
 
