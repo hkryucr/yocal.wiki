@@ -6,6 +6,8 @@
 
 ### `users`
 * `GET /api/users` - returns the user information of displayed chirps and for the User Search feature
+* `GET /api/users/:user_id/` - return a user information and its associations including 1) all of the reviews that the user wrote, 2) saved businesses, 3) 
+
 * `POST /api/users` - sign up
 
 ###`session`
@@ -37,6 +39,9 @@
 ### `reviews`
 
 * `GET /api/businesses/:business_id/reviews` - return all reviews for a business
+
+* `GET /api/users/:user_id/reviews`
+
 * `POST /api/users/:user_id/reviews` - write a review on a business
 * `DELETE /api/users/:user_id/reviews` - delete a review on a business
 * `PATCH /api/users/:user_id/reviews` - edit a review on a business
