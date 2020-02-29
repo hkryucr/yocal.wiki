@@ -6,16 +6,25 @@ MVP List
 ## 2. Production README 
 
 ## 3. Social login
-* Users can create an account and sign-in with secure authentication
+* Users can create an account and sign-in and sign-out with secure authentication
 * Users can be friends with each other
+* Users can't post reviews and rate on the restaurant without logging in
 
 ## 4. Review and rating system
-* Signed-in users may add reviews and rate on restaurants
+* Signed-in users may add reviews and rating on restaurants
+* Signed-in users may edit their own reviews and rating
+* Users can view reviews
 
-## 5. Geolocation and location-based search
+## 5. Photo uploading
+* Users can upload their profile photos.
+* Users can upload photos on restaurants.
+
+## 6. Geolocation and location-based search
 * Search for restaurants based on current location or specific location
 * Google Maps API implementation allows users to locate restaurants on maps
 
-## 6. Photo uploading
-* Users can upload their profile photos.
-* Users can upload photos on restaurants.
+## 7. Dashboard and Profile
+* Users have a private dashboard of their reviews
+* Users have a private dashboard of their saved restaurants
+* Users have a private dashboard of their profiles
+
