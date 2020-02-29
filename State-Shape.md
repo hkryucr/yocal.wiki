@@ -158,14 +158,14 @@
         reviews: {
             1: {
                 id: 1,
-                userId: 2,
+                authorId: 2,
                 businessId: 2,
                 rating: 4,
                 text: "This is a great restaurant"
             },
             2: {
                 id: 2,
-                userId: 2,
+                authorId: 2,
                 businessId: 1,
                 rating: 5,
                 text: "Went back again to this place since the last time i visited the bay area 5 months ago, and nothing has changed. Still the sketchy Mission, Still the cashier..."
