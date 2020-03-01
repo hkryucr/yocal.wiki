@@ -15,5 +15,26 @@
   </div> 
 </div>
 // Set the background image behind the tags above
+
+<div className="business-search-container">
+  <div className="business-search-content">
+    <h2>Find the Best Businesses in Town</h2>
+    <div>
+    // 4 different business search key words and photos go here
+    </div>
+  </div>
+</div>
+
+<div className="footer">
+  <div className="footer-content">
+    <div className="main-footer">
+    // here three divs go here 
+    // main footer section including about, discover, yelp for business owner and languages
+    // yelp city landscape img
+    // copy right
+    </div>
+
+  </div>
+</div>
 ```
 
