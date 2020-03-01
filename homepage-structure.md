@@ -1,3 +1,4 @@
+```
 <div className="header-top-addons"> Go to Yelp for Business Owners</div>
 // here the advertisement div goes
 <div className="yocal-container homepage-hero"> 
@@ -14,5 +15,5 @@
   </div> 
 </div>
 // Set the background image behind the tags above
-
+```
 
