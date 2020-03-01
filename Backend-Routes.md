@@ -5,7 +5,7 @@
 ## API Endpoints
 
 ### `users`
-* `GET /api/users` - returns the user information of displayed chirps and for the User Search feature
+* `GET /api/users` - returns all users
 
 * `GET /api/users/:id/` - returns a user information and its associations including 1) all of the reviews that the user wrote, 2) saved businesses, 3) friends
 
