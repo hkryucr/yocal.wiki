@@ -10,8 +10,8 @@
 * `GET /api/users/:id/` - returns a user information and its associations including 1) all of the reviews that the user wrote, 2) saved businesses, 3) friends
 
 * `POST /api/users` - signs up
-* `PATCH /api/users/:id` - edit a user's information
-* `DELETE /api/users/:id` - remove an account
+* `PATCH /api/users/:id` - edits a user's information
+* `DELETE /api/users/:id` - removes an account
 
 ### `session`
 * `POST /api/session` - logs in
