@@ -5,7 +5,7 @@ MVP List
 
 ## 2. Production README 
 
-## 3. Social login
+## 3. Social login (March 2, 2020)
 * Users can create an account and sign-in and sign-out with secure authentication
 * Users can be friends with each other
 * Users can't post reviews and rate on the restaurant without logging in
